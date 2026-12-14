@@ -1,6 +1,6 @@
 name: avatar_sheen
 description: A soft band of light that sweeps across avatars, initials tiles and badges, taking turns so only one plays at a time. Respects reduced-motion settings.
-version: 0.1.1
+version: 0.1.2
 repository: https://github.com/hegdev2026/avatar_sheen
 
 environment:
