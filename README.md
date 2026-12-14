@@ -91,10 +91,10 @@ flutter run
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/subshegde">
-        <img src="https://images.weserv.nl/?url=github.com/subshegde.png&w=120&h=120&fit=cover&mask=circle" width="96" height="96" alt="subshegde" />
+      <a href="https://github.com/hegdev2026">
+        <img src="https://images.weserv.nl/?url=github.com/hegdev2026.png&w=120&h=120&fit=cover&mask=circle" width="96" height="96" alt="hegdev2026" />
         <br />
-        <sub><b>subshegde</b></sub>
+        <sub><b>hegdev2026</b></sub>
       </a>
       <br />
       <sub>Author &amp; Maintainer</sub>
